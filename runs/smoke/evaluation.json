@@ -1,0 +1,166 @@
+{
+  "models": {
+    "Original ResNet-18": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 0.0,
+      "validation": {
+        "0.0": {
+          "retain_pct": 2.0202020202020203,
+          "forget_pct": 0.0
+        },
+        "0.2": {
+          "retain_pct": 0.10101010101010101,
+          "forget_pct": 100.0
+        },
+        "0.4": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.6": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.8": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "1.0": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        }
+      }
+    },
+    "Naive retraining": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 0.2,
+      "validation": {
+        "0.0": {
+          "retain_pct": 1.2121212121212122,
+          "forget_pct": 0.0
+        },
+        "0.2": {
+          "retain_pct": 1.2121212121212122,
+          "forget_pct": 0.0
+        },
+        "0.4": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.6": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.8": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "1.0": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        }
+      }
+    },
+    "SISA before deletion": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 0.0,
+      "validation": {
+        "0.0": {
+          "retain_pct": 1.6666666666666667,
+          "forget_pct": 0.0
+        },
+        "0.2": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.4": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.6": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.8": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "1.0": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        }
+      }
+    },
+    "SISA after deletion": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 0.0,
+      "validation": {
+        "0.0": {
+          "retain_pct": 1.3131313131313131,
+          "forget_pct": 0.0
+        },
+        "0.2": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.4": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.6": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.8": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "1.0": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        }
+      }
+    },
+    "Spotter after deletion": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 0.0,
+      "validation": {
+        "0.0": {
+          "retain_pct": 2.0202020202020203,
+          "forget_pct": 0.0
+        },
+        "0.2": {
+          "retain_pct": 0.10101010101010101,
+          "forget_pct": 100.0
+        },
+        "0.4": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.6": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "0.8": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        },
+        "1.0": {
+          "retain_pct": 0.0,
+          "forget_pct": 100.0
+        }
+      }
+    }
+  },
+  "evaluated": [
+    "Original ResNet-18",
+    "Naive retraining",
+    "SISA before deletion",
+    "SISA after deletion",
+    "Spotter after deletion"
+  ]
+}

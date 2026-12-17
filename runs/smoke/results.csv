@@ -1,0 +1,6 @@
+method,seed,profile,forget_class,baseline,retain_pct,forget_pct,retain_delta_pp,pra_forget_pct,pra_retain_pct,pra_alpha,pra_full_replacement_forget_pct,pra_full_replacement_retain_pct,initial_training_seconds,deletion_seconds,deletion_optimizer_steps,deletion_training_examples,checkpoint_bytes,replayed_shards,replayed_stages
+Original ResNet-18,42,smoke,apple,Original ResNet-18,1.9595959595959598,0.0,0.0,0.0,1.9595959595959598,0.0,100.0,0.0,1.5659425999983796,n/a,n/a,n/a,89861123,n/a,n/a
+Naive retraining,42,smoke,apple,Original ResNet-18,1.1111111111111112,0.0,-0.8484848484848486,0.0,1.1111111111111112,0.2,100.0,0.0,1.5659425999983796,0.4853990999981761,10,1188,89860553,n/a,n/a
+SISA before deletion,42,smoke,apple,SISA before deletion,1.9696969696969695,3.0,0.0,3.0,1.9696969696969695,0.0,100.0,0.0,2.4599084999936167,n/a,n/a,n/a,1437787088,n/a,n/a
+SISA after deletion,42,smoke,apple,SISA before deletion,1.7171717171717171,0.0,-0.2525252525252524,0.0,1.7171717171717171,0.0,100.0,0.0,2.4599084999936167,2.080355599995528,25,2375,1437803126,4,11
+Spotter after deletion,42,smoke,apple,Original ResNet-18,1.9696969696969695,0.0,0.010101010101009722,0.0,1.9696969696969695,0.0,100.0,0.0,1.5659425999983796,1.0774615000009362,1,12,89860933,n/a,n/a

@@ -1,0 +1,2 @@
+runs/**/*.csv text eol=lf
+runs/**/*.json text eol=lf

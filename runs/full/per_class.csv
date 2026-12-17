@@ -1,0 +1,501 @@
+method,class_index,fine_label,forget,n_test,accuracy_pct,baseline_delta_pp,pra_accuracy_pct
+Original ResNet-18,0,apple,True,100,85.0,0.0,83.0
+Original ResNet-18,1,aquarium_fish,False,100,87.0,0.0,87.0
+Original ResNet-18,2,baby,False,100,60.0,0.0,60.0
+Original ResNet-18,3,bear,False,100,62.0,0.0,62.0
+Original ResNet-18,4,beaver,False,100,51.0,0.0,51.0
+Original ResNet-18,5,bed,False,100,79.0,0.0,79.0
+Original ResNet-18,6,bee,False,100,79.0,0.0,79.0
+Original ResNet-18,7,beetle,False,100,76.0,0.0,76.0
+Original ResNet-18,8,bicycle,False,100,87.0,0.0,87.0
+Original ResNet-18,9,bottle,False,100,87.0,0.0,87.0
+Original ResNet-18,10,bowl,False,100,52.0,0.0,52.0
+Original ResNet-18,11,boy,False,100,47.0,0.0,47.0
+Original ResNet-18,12,bridge,False,100,85.0,0.0,85.0
+Original ResNet-18,13,bus,False,100,65.0,0.0,65.0
+Original ResNet-18,14,butterfly,False,100,74.0,0.0,74.0
+Original ResNet-18,15,camel,False,100,80.0,0.0,80.0
+Original ResNet-18,16,can,False,100,77.0,0.0,77.0
+Original ResNet-18,17,castle,False,100,83.0,0.0,83.0
+Original ResNet-18,18,caterpillar,False,100,66.0,0.0,66.0
+Original ResNet-18,19,cattle,False,100,66.0,0.0,66.0
+Original ResNet-18,20,chair,False,100,88.0,0.0,88.0
+Original ResNet-18,21,chimpanzee,False,100,81.0,0.0,81.0
+Original ResNet-18,22,clock,False,100,73.0,0.0,73.0
+Original ResNet-18,23,cloud,False,100,82.0,0.0,82.0
+Original ResNet-18,24,cockroach,False,100,86.0,0.0,86.0
+Original ResNet-18,25,couch,False,100,64.0,0.0,64.0
+Original ResNet-18,26,crab,False,100,64.0,0.0,64.0
+Original ResNet-18,27,crocodile,False,100,54.0,0.0,54.0
+Original ResNet-18,28,cup,False,100,78.0,0.0,78.0
+Original ResNet-18,29,dinosaur,False,100,74.0,0.0,74.0
+Original ResNet-18,30,dolphin,False,100,61.0,0.0,61.0
+Original ResNet-18,31,elephant,False,100,68.0,0.0,68.0
+Original ResNet-18,32,flatfish,False,100,71.0,0.0,71.0
+Original ResNet-18,33,forest,False,100,65.0,0.0,65.0
+Original ResNet-18,34,fox,False,100,75.0,0.0,75.0
+Original ResNet-18,35,girl,False,100,52.0,0.0,52.0
+Original ResNet-18,36,hamster,False,100,79.0,0.0,79.0
+Original ResNet-18,37,house,False,100,78.0,0.0,78.0
+Original ResNet-18,38,kangaroo,False,100,63.0,0.0,63.0
+Original ResNet-18,39,keyboard,False,100,92.0,0.0,92.0
+Original ResNet-18,40,lamp,False,100,73.0,0.0,73.0
+Original ResNet-18,41,lawn_mower,False,100,88.0,0.0,88.0
+Original ResNet-18,42,leopard,False,100,74.0,0.0,74.0
+Original ResNet-18,43,lion,False,100,74.0,0.0,74.0
+Original ResNet-18,44,lizard,False,100,48.0,0.0,48.0
+Original ResNet-18,45,lobster,False,100,66.0,0.0,66.0
+Original ResNet-18,46,man,False,100,51.0,0.0,51.0
+Original ResNet-18,47,maple_tree,False,100,63.0,0.0,63.0
+Original ResNet-18,48,motorcycle,False,100,93.0,0.0,93.0
+Original ResNet-18,49,mountain,False,100,83.0,0.0,83.0
+Original ResNet-18,50,mouse,False,100,55.0,0.0,55.0
+Original ResNet-18,51,mushroom,False,100,78.0,0.0,78.0
+Original ResNet-18,52,oak_tree,False,100,64.0,0.0,64.0
+Original ResNet-18,53,orange,False,100,92.0,0.0,92.0
+Original ResNet-18,54,orchid,False,100,83.0,0.0,83.0
+Original ResNet-18,55,otter,False,100,48.0,0.0,48.0
+Original ResNet-18,56,palm_tree,False,100,85.0,0.0,85.0
+Original ResNet-18,57,pear,False,100,80.0,0.0,80.0
+Original ResNet-18,58,pickup_truck,False,100,85.0,0.0,85.0
+Original ResNet-18,59,pine_tree,False,100,69.0,0.0,69.0
+Original ResNet-18,60,plain,False,100,82.0,0.0,82.0
+Original ResNet-18,61,plate,False,100,72.0,0.0,72.0
+Original ResNet-18,62,poppy,False,100,76.0,0.0,76.0
+Original ResNet-18,63,porcupine,False,100,73.0,0.0,73.0
+Original ResNet-18,64,possum,False,100,45.0,0.0,45.0
+Original ResNet-18,65,rabbit,False,100,62.0,0.0,62.0
+Original ResNet-18,66,raccoon,False,100,74.0,0.0,74.0
+Original ResNet-18,67,ray,False,100,61.0,0.0,61.0
+Original ResNet-18,68,road,False,100,95.0,0.0,95.0
+Original ResNet-18,69,rocket,False,100,77.0,0.0,77.0
+Original ResNet-18,70,rose,False,100,77.0,0.0,77.0
+Original ResNet-18,71,sea,False,100,85.0,0.0,85.0
+Original ResNet-18,72,seal,False,100,50.0,0.0,50.0
+Original ResNet-18,73,shark,False,100,55.0,0.0,55.0
+Original ResNet-18,74,shrew,False,100,53.0,0.0,53.0
+Original ResNet-18,75,skunk,False,100,90.0,0.0,90.0
+Original ResNet-18,76,skyscraper,False,100,86.0,0.0,86.0
+Original ResNet-18,77,snail,False,100,65.0,0.0,65.0
+Original ResNet-18,78,snake,False,100,68.0,0.0,68.0
+Original ResNet-18,79,spider,False,100,74.0,0.0,74.0
+Original ResNet-18,80,squirrel,False,100,57.0,0.0,57.0
+Original ResNet-18,81,streetcar,False,100,77.0,0.0,77.0
+Original ResNet-18,82,sunflower,False,100,93.0,0.0,93.0
+Original ResNet-18,83,sweet_pepper,False,100,68.0,0.0,69.0
+Original ResNet-18,84,table,False,100,62.0,0.0,62.0
+Original ResNet-18,85,tank,False,100,83.0,0.0,83.0
+Original ResNet-18,86,telephone,False,100,71.0,0.0,71.0
+Original ResNet-18,87,television,False,100,85.0,0.0,85.0
+Original ResNet-18,88,tiger,False,100,77.0,0.0,77.0
+Original ResNet-18,89,tractor,False,100,90.0,0.0,90.0
+Original ResNet-18,90,train,False,100,85.0,0.0,85.0
+Original ResNet-18,91,trout,False,100,82.0,0.0,82.0
+Original ResNet-18,92,tulip,False,100,69.0,0.0,69.0
+Original ResNet-18,93,turtle,False,100,56.0,0.0,56.0
+Original ResNet-18,94,wardrobe,False,100,94.0,0.0,94.0
+Original ResNet-18,95,whale,False,100,74.0,0.0,74.0
+Original ResNet-18,96,willow_tree,False,100,71.0,0.0,71.0
+Original ResNet-18,97,wolf,False,100,79.0,0.0,79.0
+Original ResNet-18,98,woman,False,100,62.0,0.0,62.0
+Original ResNet-18,99,worm,False,100,68.0,0.0,68.0
+Naive retraining,0,apple,True,100,0.0,-85.0,28.0
+Naive retraining,1,aquarium_fish,False,100,88.0,1.0,85.0
+Naive retraining,2,baby,False,100,61.0,1.0,59.0
+Naive retraining,3,bear,False,100,59.0,-3.0,59.0
+Naive retraining,4,beaver,False,100,61.0,10.0,61.0
+Naive retraining,5,bed,False,100,73.0,-6.0,73.0
+Naive retraining,6,bee,False,100,81.0,2.0,81.0
+Naive retraining,7,beetle,False,100,75.0,-1.0,74.0
+Naive retraining,8,bicycle,False,100,88.0,1.0,88.0
+Naive retraining,9,bottle,False,100,83.0,-4.0,80.0
+Naive retraining,10,bowl,False,100,56.0,4.0,54.0
+Naive retraining,11,boy,False,100,53.0,6.0,53.0
+Naive retraining,12,bridge,False,100,87.0,2.0,86.0
+Naive retraining,13,bus,False,100,66.0,1.0,66.0
+Naive retraining,14,butterfly,False,100,70.0,-4.0,68.0
+Naive retraining,15,camel,False,100,79.0,-1.0,79.0
+Naive retraining,16,can,False,100,70.0,-7.0,70.0
+Naive retraining,17,castle,False,100,81.0,-2.0,81.0
+Naive retraining,18,caterpillar,False,100,64.0,-2.0,63.0
+Naive retraining,19,cattle,False,100,67.0,1.0,67.0
+Naive retraining,20,chair,False,100,85.0,-3.0,85.0
+Naive retraining,21,chimpanzee,False,100,86.0,5.0,86.0
+Naive retraining,22,clock,False,100,71.0,-2.0,69.0
+Naive retraining,23,cloud,False,100,83.0,1.0,83.0
+Naive retraining,24,cockroach,False,100,83.0,-3.0,83.0
+Naive retraining,25,couch,False,100,58.0,-6.0,56.0
+Naive retraining,26,crab,False,100,72.0,8.0,72.0
+Naive retraining,27,crocodile,False,100,65.0,11.0,65.0
+Naive retraining,28,cup,False,100,78.0,0.0,78.0
+Naive retraining,29,dinosaur,False,100,68.0,-6.0,68.0
+Naive retraining,30,dolphin,False,100,63.0,2.0,63.0
+Naive retraining,31,elephant,False,100,68.0,0.0,68.0
+Naive retraining,32,flatfish,False,100,70.0,-1.0,70.0
+Naive retraining,33,forest,False,100,70.0,5.0,70.0
+Naive retraining,34,fox,False,100,76.0,1.0,76.0
+Naive retraining,35,girl,False,100,57.0,5.0,56.0
+Naive retraining,36,hamster,False,100,83.0,4.0,82.0
+Naive retraining,37,house,False,100,78.0,0.0,78.0
+Naive retraining,38,kangaroo,False,100,58.0,-5.0,58.0
+Naive retraining,39,keyboard,False,100,89.0,-3.0,88.0
+Naive retraining,40,lamp,False,100,71.0,-2.0,69.0
+Naive retraining,41,lawn_mower,False,100,91.0,3.0,91.0
+Naive retraining,42,leopard,False,100,76.0,2.0,76.0
+Naive retraining,43,lion,False,100,80.0,6.0,80.0
+Naive retraining,44,lizard,False,100,52.0,4.0,50.0
+Naive retraining,45,lobster,False,100,64.0,-2.0,62.0
+Naive retraining,46,man,False,100,54.0,3.0,54.0
+Naive retraining,47,maple_tree,False,100,57.0,-6.0,57.0
+Naive retraining,48,motorcycle,False,100,91.0,-2.0,91.0
+Naive retraining,49,mountain,False,100,85.0,2.0,85.0
+Naive retraining,50,mouse,False,100,54.0,-1.0,54.0
+Naive retraining,51,mushroom,False,100,69.0,-9.0,69.0
+Naive retraining,52,oak_tree,False,100,66.0,2.0,66.0
+Naive retraining,53,orange,False,100,89.0,-3.0,87.0
+Naive retraining,54,orchid,False,100,87.0,4.0,87.0
+Naive retraining,55,otter,False,100,44.0,-4.0,44.0
+Naive retraining,56,palm_tree,False,100,87.0,2.0,87.0
+Naive retraining,57,pear,False,100,83.0,3.0,80.0
+Naive retraining,58,pickup_truck,False,100,84.0,-1.0,84.0
+Naive retraining,59,pine_tree,False,100,66.0,-3.0,66.0
+Naive retraining,60,plain,False,100,90.0,8.0,90.0
+Naive retraining,61,plate,False,100,70.0,-2.0,68.0
+Naive retraining,62,poppy,False,100,76.0,0.0,75.0
+Naive retraining,63,porcupine,False,100,69.0,-4.0,69.0
+Naive retraining,64,possum,False,100,51.0,6.0,51.0
+Naive retraining,65,rabbit,False,100,56.0,-6.0,55.0
+Naive retraining,66,raccoon,False,100,76.0,2.0,76.0
+Naive retraining,67,ray,False,100,66.0,5.0,65.0
+Naive retraining,68,road,False,100,93.0,-2.0,93.0
+Naive retraining,69,rocket,False,100,81.0,4.0,81.0
+Naive retraining,70,rose,False,100,72.0,-5.0,72.0
+Naive retraining,71,sea,False,100,85.0,0.0,85.0
+Naive retraining,72,seal,False,100,51.0,1.0,50.0
+Naive retraining,73,shark,False,100,58.0,3.0,58.0
+Naive retraining,74,shrew,False,100,50.0,-3.0,50.0
+Naive retraining,75,skunk,False,100,95.0,5.0,95.0
+Naive retraining,76,skyscraper,False,100,88.0,2.0,88.0
+Naive retraining,77,snail,False,100,65.0,0.0,64.0
+Naive retraining,78,snake,False,100,65.0,-3.0,65.0
+Naive retraining,79,spider,False,100,77.0,3.0,77.0
+Naive retraining,80,squirrel,False,100,61.0,4.0,61.0
+Naive retraining,81,streetcar,False,100,67.0,-10.0,67.0
+Naive retraining,82,sunflower,False,100,91.0,-2.0,91.0
+Naive retraining,83,sweet_pepper,False,100,69.0,1.0,69.0
+Naive retraining,84,table,False,100,72.0,10.0,72.0
+Naive retraining,85,tank,False,100,85.0,2.0,85.0
+Naive retraining,86,telephone,False,100,74.0,3.0,73.0
+Naive retraining,87,television,False,100,83.0,-2.0,83.0
+Naive retraining,88,tiger,False,100,76.0,-1.0,76.0
+Naive retraining,89,tractor,False,100,87.0,-3.0,87.0
+Naive retraining,90,train,False,100,84.0,-1.0,84.0
+Naive retraining,91,trout,False,100,80.0,-2.0,80.0
+Naive retraining,92,tulip,False,100,66.0,-3.0,66.0
+Naive retraining,93,turtle,False,100,59.0,3.0,58.0
+Naive retraining,94,wardrobe,False,100,91.0,-3.0,91.0
+Naive retraining,95,whale,False,100,73.0,-1.0,73.0
+Naive retraining,96,willow_tree,False,100,64.0,-7.0,63.0
+Naive retraining,97,wolf,False,100,75.0,-4.0,75.0
+Naive retraining,98,woman,False,100,54.0,-8.0,54.0
+Naive retraining,99,worm,False,100,72.0,4.0,72.0
+SISA before deletion,0,apple,True,100,74.0,0.0,86.0
+SISA before deletion,1,aquarium_fish,False,100,64.0,0.0,64.0
+SISA before deletion,2,baby,False,100,40.0,0.0,38.0
+SISA before deletion,3,bear,False,100,24.0,0.0,24.0
+SISA before deletion,4,beaver,False,100,29.0,0.0,29.0
+SISA before deletion,5,bed,False,100,43.0,0.0,42.0
+SISA before deletion,6,bee,False,100,59.0,0.0,59.0
+SISA before deletion,7,beetle,False,100,51.0,0.0,51.0
+SISA before deletion,8,bicycle,False,100,58.0,0.0,58.0
+SISA before deletion,9,bottle,False,100,57.0,0.0,57.0
+SISA before deletion,10,bowl,False,100,20.0,0.0,17.0
+SISA before deletion,11,boy,False,100,29.0,0.0,29.0
+SISA before deletion,12,bridge,False,100,56.0,0.0,56.0
+SISA before deletion,13,bus,False,100,41.0,0.0,41.0
+SISA before deletion,14,butterfly,False,100,29.0,0.0,28.0
+SISA before deletion,15,camel,False,100,39.0,0.0,39.0
+SISA before deletion,16,can,False,100,53.0,0.0,52.0
+SISA before deletion,17,castle,False,100,68.0,0.0,68.0
+SISA before deletion,18,caterpillar,False,100,47.0,0.0,46.0
+SISA before deletion,19,cattle,False,100,38.0,0.0,38.0
+SISA before deletion,20,chair,False,100,75.0,0.0,75.0
+SISA before deletion,21,chimpanzee,False,100,72.0,0.0,72.0
+SISA before deletion,22,clock,False,100,29.0,0.0,28.0
+SISA before deletion,23,cloud,False,100,68.0,0.0,68.0
+SISA before deletion,24,cockroach,False,100,70.0,0.0,70.0
+SISA before deletion,25,couch,False,100,30.0,0.0,28.0
+SISA before deletion,26,crab,False,100,33.0,0.0,32.0
+SISA before deletion,27,crocodile,False,100,35.0,0.0,35.0
+SISA before deletion,28,cup,False,100,47.0,0.0,46.0
+SISA before deletion,29,dinosaur,False,100,38.0,0.0,38.0
+SISA before deletion,30,dolphin,False,100,42.0,0.0,42.0
+SISA before deletion,31,elephant,False,100,51.0,0.0,51.0
+SISA before deletion,32,flatfish,False,100,40.0,0.0,39.0
+SISA before deletion,33,forest,False,100,47.0,0.0,47.0
+SISA before deletion,34,fox,False,100,45.0,0.0,45.0
+SISA before deletion,35,girl,False,100,31.0,0.0,31.0
+SISA before deletion,36,hamster,False,100,45.0,0.0,45.0
+SISA before deletion,37,house,False,100,54.0,0.0,54.0
+SISA before deletion,38,kangaroo,False,100,29.0,0.0,29.0
+SISA before deletion,39,keyboard,False,100,65.0,0.0,65.0
+SISA before deletion,40,lamp,False,100,37.0,0.0,37.0
+SISA before deletion,41,lawn_mower,False,100,66.0,0.0,66.0
+SISA before deletion,42,leopard,False,100,48.0,0.0,48.0
+SISA before deletion,43,lion,False,100,60.0,0.0,60.0
+SISA before deletion,44,lizard,False,100,24.0,0.0,23.0
+SISA before deletion,45,lobster,False,100,31.0,0.0,30.0
+SISA before deletion,46,man,False,100,29.0,0.0,29.0
+SISA before deletion,47,maple_tree,False,100,44.0,0.0,43.0
+SISA before deletion,48,motorcycle,False,100,80.0,0.0,80.0
+SISA before deletion,49,mountain,False,100,67.0,0.0,67.0
+SISA before deletion,50,mouse,False,100,22.0,0.0,22.0
+SISA before deletion,51,mushroom,False,100,44.0,0.0,44.0
+SISA before deletion,52,oak_tree,False,100,71.0,0.0,71.0
+SISA before deletion,53,orange,False,100,85.0,0.0,80.0
+SISA before deletion,54,orchid,False,100,65.0,0.0,65.0
+SISA before deletion,55,otter,False,100,14.0,0.0,14.0
+SISA before deletion,56,palm_tree,False,100,68.0,0.0,68.0
+SISA before deletion,57,pear,False,100,58.0,0.0,44.0
+SISA before deletion,58,pickup_truck,False,100,56.0,0.0,56.0
+SISA before deletion,59,pine_tree,False,100,42.0,0.0,41.0
+SISA before deletion,60,plain,False,100,80.0,0.0,80.0
+SISA before deletion,61,plate,False,100,43.0,0.0,43.0
+SISA before deletion,62,poppy,False,100,58.0,0.0,57.0
+SISA before deletion,63,porcupine,False,100,39.0,0.0,39.0
+SISA before deletion,64,possum,False,100,25.0,0.0,25.0
+SISA before deletion,65,rabbit,False,100,24.0,0.0,22.0
+SISA before deletion,66,raccoon,False,100,44.0,0.0,44.0
+SISA before deletion,67,ray,False,100,39.0,0.0,39.0
+SISA before deletion,68,road,False,100,88.0,0.0,88.0
+SISA before deletion,69,rocket,False,100,69.0,0.0,69.0
+SISA before deletion,70,rose,False,100,49.0,0.0,45.0
+SISA before deletion,71,sea,False,100,66.0,0.0,66.0
+SISA before deletion,72,seal,False,100,24.0,0.0,24.0
+SISA before deletion,73,shark,False,100,43.0,0.0,43.0
+SISA before deletion,74,shrew,False,100,35.0,0.0,35.0
+SISA before deletion,75,skunk,False,100,79.0,0.0,79.0
+SISA before deletion,76,skyscraper,False,100,73.0,0.0,73.0
+SISA before deletion,77,snail,False,100,31.0,0.0,30.0
+SISA before deletion,78,snake,False,100,30.0,0.0,30.0
+SISA before deletion,79,spider,False,100,36.0,0.0,36.0
+SISA before deletion,80,squirrel,False,100,26.0,0.0,26.0
+SISA before deletion,81,streetcar,False,100,58.0,0.0,58.0
+SISA before deletion,82,sunflower,False,100,83.0,0.0,82.0
+SISA before deletion,83,sweet_pepper,False,100,45.0,0.0,34.0
+SISA before deletion,84,table,False,100,40.0,0.0,40.0
+SISA before deletion,85,tank,False,100,64.0,0.0,64.0
+SISA before deletion,86,telephone,False,100,53.0,0.0,53.0
+SISA before deletion,87,television,False,100,63.0,0.0,62.0
+SISA before deletion,88,tiger,False,100,57.0,0.0,57.0
+SISA before deletion,89,tractor,False,100,57.0,0.0,57.0
+SISA before deletion,90,train,False,100,39.0,0.0,39.0
+SISA before deletion,91,trout,False,100,58.0,0.0,58.0
+SISA before deletion,92,tulip,False,100,31.0,0.0,26.0
+SISA before deletion,93,turtle,False,100,24.0,0.0,24.0
+SISA before deletion,94,wardrobe,False,100,81.0,0.0,77.0
+SISA before deletion,95,whale,False,100,56.0,0.0,56.0
+SISA before deletion,96,willow_tree,False,100,41.0,0.0,41.0
+SISA before deletion,97,wolf,False,100,51.0,0.0,51.0
+SISA before deletion,98,woman,False,100,24.0,0.0,24.0
+SISA before deletion,99,worm,False,100,48.0,0.0,47.0
+SISA after deletion,0,apple,True,100,0.0,-74.0,0.0
+SISA after deletion,1,aquarium_fish,False,100,67.0,3.0,67.0
+SISA after deletion,2,baby,False,100,38.0,-2.0,38.0
+SISA after deletion,3,bear,False,100,24.0,0.0,24.0
+SISA after deletion,4,beaver,False,100,30.0,1.0,30.0
+SISA after deletion,5,bed,False,100,37.0,-6.0,37.0
+SISA after deletion,6,bee,False,100,59.0,0.0,59.0
+SISA after deletion,7,beetle,False,100,50.0,-1.0,50.0
+SISA after deletion,8,bicycle,False,100,53.0,-5.0,53.0
+SISA after deletion,9,bottle,False,100,51.0,-6.0,51.0
+SISA after deletion,10,bowl,False,100,17.0,-3.0,17.0
+SISA after deletion,11,boy,False,100,29.0,0.0,29.0
+SISA after deletion,12,bridge,False,100,54.0,-2.0,54.0
+SISA after deletion,13,bus,False,100,41.0,0.0,40.0
+SISA after deletion,14,butterfly,False,100,26.0,-3.0,26.0
+SISA after deletion,15,camel,False,100,33.0,-6.0,33.0
+SISA after deletion,16,can,False,100,50.0,-3.0,50.0
+SISA after deletion,17,castle,False,100,68.0,0.0,68.0
+SISA after deletion,18,caterpillar,False,100,46.0,-1.0,46.0
+SISA after deletion,19,cattle,False,100,38.0,0.0,38.0
+SISA after deletion,20,chair,False,100,77.0,2.0,77.0
+SISA after deletion,21,chimpanzee,False,100,72.0,0.0,72.0
+SISA after deletion,22,clock,False,100,29.0,0.0,30.0
+SISA after deletion,23,cloud,False,100,72.0,4.0,72.0
+SISA after deletion,24,cockroach,False,100,69.0,-1.0,69.0
+SISA after deletion,25,couch,False,100,30.0,0.0,30.0
+SISA after deletion,26,crab,False,100,32.0,-1.0,32.0
+SISA after deletion,27,crocodile,False,100,35.0,0.0,35.0
+SISA after deletion,28,cup,False,100,46.0,-1.0,46.0
+SISA after deletion,29,dinosaur,False,100,39.0,1.0,39.0
+SISA after deletion,30,dolphin,False,100,42.0,0.0,42.0
+SISA after deletion,31,elephant,False,100,42.0,-9.0,42.0
+SISA after deletion,32,flatfish,False,100,32.0,-8.0,32.0
+SISA after deletion,33,forest,False,100,42.0,-5.0,42.0
+SISA after deletion,34,fox,False,100,42.0,-3.0,42.0
+SISA after deletion,35,girl,False,100,30.0,-1.0,31.0
+SISA after deletion,36,hamster,False,100,44.0,-1.0,44.0
+SISA after deletion,37,house,False,100,38.0,-16.0,38.0
+SISA after deletion,38,kangaroo,False,100,28.0,-1.0,28.0
+SISA after deletion,39,keyboard,False,100,57.0,-8.0,57.0
+SISA after deletion,40,lamp,False,100,32.0,-5.0,32.0
+SISA after deletion,41,lawn_mower,False,100,67.0,1.0,67.0
+SISA after deletion,42,leopard,False,100,47.0,-1.0,47.0
+SISA after deletion,43,lion,False,100,50.0,-10.0,50.0
+SISA after deletion,44,lizard,False,100,24.0,0.0,24.0
+SISA after deletion,45,lobster,False,100,26.0,-5.0,26.0
+SISA after deletion,46,man,False,100,28.0,-1.0,28.0
+SISA after deletion,47,maple_tree,False,100,44.0,0.0,44.0
+SISA after deletion,48,motorcycle,False,100,76.0,-4.0,76.0
+SISA after deletion,49,mountain,False,100,62.0,-5.0,62.0
+SISA after deletion,50,mouse,False,100,21.0,-1.0,21.0
+SISA after deletion,51,mushroom,False,100,38.0,-6.0,38.0
+SISA after deletion,52,oak_tree,False,100,74.0,3.0,74.0
+SISA after deletion,53,orange,False,100,82.0,-3.0,82.0
+SISA after deletion,54,orchid,False,100,66.0,1.0,66.0
+SISA after deletion,55,otter,False,100,15.0,1.0,15.0
+SISA after deletion,56,palm_tree,False,100,67.0,-1.0,67.0
+SISA after deletion,57,pear,False,100,58.0,0.0,58.0
+SISA after deletion,58,pickup_truck,False,100,53.0,-3.0,53.0
+SISA after deletion,59,pine_tree,False,100,36.0,-6.0,36.0
+SISA after deletion,60,plain,False,100,80.0,0.0,80.0
+SISA after deletion,61,plate,False,100,41.0,-2.0,41.0
+SISA after deletion,62,poppy,False,100,51.0,-7.0,51.0
+SISA after deletion,63,porcupine,False,100,41.0,2.0,41.0
+SISA after deletion,64,possum,False,100,27.0,2.0,27.0
+SISA after deletion,65,rabbit,False,100,24.0,0.0,24.0
+SISA after deletion,66,raccoon,False,100,39.0,-5.0,39.0
+SISA after deletion,67,ray,False,100,41.0,2.0,41.0
+SISA after deletion,68,road,False,100,84.0,-4.0,84.0
+SISA after deletion,69,rocket,False,100,65.0,-4.0,65.0
+SISA after deletion,70,rose,False,100,48.0,-1.0,48.0
+SISA after deletion,71,sea,False,100,65.0,-1.0,65.0
+SISA after deletion,72,seal,False,100,17.0,-7.0,17.0
+SISA after deletion,73,shark,False,100,49.0,6.0,49.0
+SISA after deletion,74,shrew,False,100,35.0,0.0,35.0
+SISA after deletion,75,skunk,False,100,83.0,4.0,83.0
+SISA after deletion,76,skyscraper,False,100,72.0,-1.0,72.0
+SISA after deletion,77,snail,False,100,28.0,-3.0,28.0
+SISA after deletion,78,snake,False,100,27.0,-3.0,27.0
+SISA after deletion,79,spider,False,100,36.0,0.0,36.0
+SISA after deletion,80,squirrel,False,100,19.0,-7.0,19.0
+SISA after deletion,81,streetcar,False,100,59.0,1.0,59.0
+SISA after deletion,82,sunflower,False,100,79.0,-4.0,79.0
+SISA after deletion,83,sweet_pepper,False,100,46.0,1.0,46.0
+SISA after deletion,84,table,False,100,33.0,-7.0,33.0
+SISA after deletion,85,tank,False,100,62.0,-2.0,62.0
+SISA after deletion,86,telephone,False,100,51.0,-2.0,51.0
+SISA after deletion,87,television,False,100,57.0,-6.0,57.0
+SISA after deletion,88,tiger,False,100,55.0,-2.0,55.0
+SISA after deletion,89,tractor,False,100,61.0,4.0,61.0
+SISA after deletion,90,train,False,100,46.0,7.0,46.0
+SISA after deletion,91,trout,False,100,55.0,-3.0,55.0
+SISA after deletion,92,tulip,False,100,33.0,2.0,33.0
+SISA after deletion,93,turtle,False,100,21.0,-3.0,21.0
+SISA after deletion,94,wardrobe,False,100,78.0,-3.0,78.0
+SISA after deletion,95,whale,False,100,51.0,-5.0,51.0
+SISA after deletion,96,willow_tree,False,100,39.0,-2.0,39.0
+SISA after deletion,97,wolf,False,100,50.0,-1.0,50.0
+SISA after deletion,98,woman,False,100,21.0,-3.0,21.0
+SISA after deletion,99,worm,False,100,46.0,-2.0,46.0
+Spotter after deletion,0,apple,True,100,0.0,-85.0,34.0
+Spotter after deletion,1,aquarium_fish,False,100,80.0,-7.0,75.0
+Spotter after deletion,2,baby,False,100,58.0,-2.0,57.0
+Spotter after deletion,3,bear,False,100,50.0,-12.0,50.0
+Spotter after deletion,4,beaver,False,100,46.0,-5.0,46.0
+Spotter after deletion,5,bed,False,100,76.0,-3.0,76.0
+Spotter after deletion,6,bee,False,100,76.0,-3.0,75.0
+Spotter after deletion,7,beetle,False,100,63.0,-13.0,63.0
+Spotter after deletion,8,bicycle,False,100,84.0,-3.0,83.0
+Spotter after deletion,9,bottle,False,100,86.0,-1.0,86.0
+Spotter after deletion,10,bowl,False,100,40.0,-12.0,38.0
+Spotter after deletion,11,boy,False,100,34.0,-13.0,34.0
+Spotter after deletion,12,bridge,False,100,90.0,5.0,89.0
+Spotter after deletion,13,bus,False,100,66.0,1.0,66.0
+Spotter after deletion,14,butterfly,False,100,80.0,6.0,77.0
+Spotter after deletion,15,camel,False,100,75.0,-5.0,75.0
+Spotter after deletion,16,can,False,100,65.0,-12.0,63.0
+Spotter after deletion,17,castle,False,100,88.0,5.0,88.0
+Spotter after deletion,18,caterpillar,False,100,76.0,10.0,72.0
+Spotter after deletion,19,cattle,False,100,51.0,-15.0,50.0
+Spotter after deletion,20,chair,False,100,90.0,2.0,90.0
+Spotter after deletion,21,chimpanzee,False,100,71.0,-10.0,71.0
+Spotter after deletion,22,clock,False,100,79.0,6.0,74.0
+Spotter after deletion,23,cloud,False,100,80.0,-2.0,80.0
+Spotter after deletion,24,cockroach,False,100,87.0,1.0,87.0
+Spotter after deletion,25,couch,False,100,56.0,-8.0,55.0
+Spotter after deletion,26,crab,False,100,59.0,-5.0,56.0
+Spotter after deletion,27,crocodile,False,100,56.0,2.0,56.0
+Spotter after deletion,28,cup,False,100,74.0,-4.0,73.0
+Spotter after deletion,29,dinosaur,False,100,75.0,1.0,75.0
+Spotter after deletion,30,dolphin,False,100,70.0,9.0,70.0
+Spotter after deletion,31,elephant,False,100,55.0,-13.0,55.0
+Spotter after deletion,32,flatfish,False,100,69.0,-2.0,68.0
+Spotter after deletion,33,forest,False,100,64.0,-1.0,64.0
+Spotter after deletion,34,fox,False,100,77.0,2.0,75.0
+Spotter after deletion,35,girl,False,100,41.0,-11.0,41.0
+Spotter after deletion,36,hamster,False,100,79.0,0.0,77.0
+Spotter after deletion,37,house,False,100,71.0,-7.0,71.0
+Spotter after deletion,38,kangaroo,False,100,66.0,3.0,66.0
+Spotter after deletion,39,keyboard,False,100,93.0,1.0,92.0
+Spotter after deletion,40,lamp,False,100,62.0,-11.0,60.0
+Spotter after deletion,41,lawn_mower,False,100,87.0,-1.0,87.0
+Spotter after deletion,42,leopard,False,100,78.0,4.0,78.0
+Spotter after deletion,43,lion,False,100,85.0,11.0,85.0
+Spotter after deletion,44,lizard,False,100,50.0,2.0,48.0
+Spotter after deletion,45,lobster,False,100,55.0,-11.0,52.0
+Spotter after deletion,46,man,False,100,42.0,-9.0,42.0
+Spotter after deletion,47,maple_tree,False,100,71.0,8.0,71.0
+Spotter after deletion,48,motorcycle,False,100,92.0,-1.0,92.0
+Spotter after deletion,49,mountain,False,100,81.0,-2.0,81.0
+Spotter after deletion,50,mouse,False,100,55.0,0.0,54.0
+Spotter after deletion,51,mushroom,False,100,86.0,8.0,86.0
+Spotter after deletion,52,oak_tree,False,100,53.0,-11.0,53.0
+Spotter after deletion,53,orange,False,100,91.0,-1.0,89.0
+Spotter after deletion,54,orchid,False,100,81.0,-2.0,78.0
+Spotter after deletion,55,otter,False,100,39.0,-9.0,39.0
+Spotter after deletion,56,palm_tree,False,100,83.0,-2.0,83.0
+Spotter after deletion,57,pear,False,100,84.0,4.0,78.0
+Spotter after deletion,58,pickup_truck,False,100,67.0,-18.0,67.0
+Spotter after deletion,59,pine_tree,False,100,77.0,8.0,76.0
+Spotter after deletion,60,plain,False,100,80.0,-2.0,80.0
+Spotter after deletion,61,plate,False,100,69.0,-3.0,69.0
+Spotter after deletion,62,poppy,False,100,68.0,-8.0,67.0
+Spotter after deletion,63,porcupine,False,100,71.0,-2.0,71.0
+Spotter after deletion,64,possum,False,100,40.0,-5.0,40.0
+Spotter after deletion,65,rabbit,False,100,60.0,-2.0,60.0
+Spotter after deletion,66,raccoon,False,100,68.0,-6.0,67.0
+Spotter after deletion,67,ray,False,100,55.0,-6.0,55.0
+Spotter after deletion,68,road,False,100,96.0,1.0,96.0
+Spotter after deletion,69,rocket,False,100,82.0,5.0,82.0
+Spotter after deletion,70,rose,False,100,73.0,-4.0,71.0
+Spotter after deletion,71,sea,False,100,84.0,-1.0,84.0
+Spotter after deletion,72,seal,False,100,47.0,-3.0,46.0
+Spotter after deletion,73,shark,False,100,44.0,-11.0,43.0
+Spotter after deletion,74,shrew,False,100,47.0,-6.0,47.0
+Spotter after deletion,75,skunk,False,100,84.0,-6.0,84.0
+Spotter after deletion,76,skyscraper,False,100,92.0,6.0,92.0
+Spotter after deletion,77,snail,False,100,66.0,1.0,66.0
+Spotter after deletion,78,snake,False,100,68.0,0.0,67.0
+Spotter after deletion,79,spider,False,100,73.0,-1.0,73.0
+Spotter after deletion,80,squirrel,False,100,64.0,7.0,63.0
+Spotter after deletion,81,streetcar,False,100,74.0,-3.0,74.0
+Spotter after deletion,82,sunflower,False,100,98.0,5.0,96.0
+Spotter after deletion,83,sweet_pepper,False,100,70.0,2.0,67.0
+Spotter after deletion,84,table,False,100,59.0,-3.0,58.0
+Spotter after deletion,85,tank,False,100,81.0,-2.0,81.0
+Spotter after deletion,86,telephone,False,100,69.0,-2.0,66.0
+Spotter after deletion,87,television,False,100,85.0,0.0,85.0
+Spotter after deletion,88,tiger,False,100,78.0,1.0,78.0
+Spotter after deletion,89,tractor,False,100,84.0,-6.0,84.0
+Spotter after deletion,90,train,False,100,84.0,-1.0,84.0
+Spotter after deletion,91,trout,False,100,73.0,-9.0,73.0
+Spotter after deletion,92,tulip,False,100,71.0,2.0,70.0
+Spotter after deletion,93,turtle,False,100,57.0,1.0,57.0
+Spotter after deletion,94,wardrobe,False,100,90.0,-4.0,89.0
+Spotter after deletion,95,whale,False,100,72.0,-2.0,72.0
+Spotter after deletion,96,willow_tree,False,100,56.0,-15.0,56.0
+Spotter after deletion,97,wolf,False,100,69.0,-10.0,69.0
+Spotter after deletion,98,woman,False,100,72.0,10.0,70.0
+Spotter after deletion,99,worm,False,100,74.0,6.0,73.0

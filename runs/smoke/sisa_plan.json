@@ -1,0 +1,46 @@
+[
+  {
+    "shard": 1,
+    "forget_counts": [
+      1,
+      2,
+      0,
+      1
+    ],
+    "first_slice": 1,
+    "replayed_stages": 4
+  },
+  {
+    "shard": 2,
+    "forget_counts": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "first_slice": 2,
+    "replayed_stages": 3
+  },
+  {
+    "shard": 3,
+    "forget_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "first_slice": 4,
+    "replayed_stages": 1
+  },
+  {
+    "shard": 4,
+    "forget_counts": [
+      0,
+      1,
+      0,
+      2
+    ],
+    "first_slice": 2,
+    "replayed_stages": 3
+  }
+]

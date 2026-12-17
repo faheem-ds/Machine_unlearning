@@ -1,0 +1,166 @@
+{
+  "models": {
+    "Original ResNet-18": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 0.2,
+      "validation": {
+        "0.0": {
+          "retain_pct": 70.25252525252526,
+          "forget_pct": 86.66666666666667
+        },
+        "0.2": {
+          "retain_pct": 70.25252525252526,
+          "forget_pct": 86.66666666666667
+        },
+        "0.4": {
+          "retain_pct": 70.25252525252526,
+          "forget_pct": 80.0
+        },
+        "0.6": {
+          "retain_pct": 70.25252525252526,
+          "forget_pct": 73.33333333333333
+        },
+        "0.8": {
+          "retain_pct": 70.3030303030303,
+          "forget_pct": 73.33333333333333
+        },
+        "1.0": {
+          "retain_pct": 70.2020202020202,
+          "forget_pct": 60.0
+        }
+      }
+    },
+    "Naive retraining": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 1.0,
+      "validation": {
+        "0.0": {
+          "retain_pct": 71.71717171717171,
+          "forget_pct": 0.0
+        },
+        "0.2": {
+          "retain_pct": 71.71717171717171,
+          "forget_pct": 0.0
+        },
+        "0.4": {
+          "retain_pct": 71.71717171717171,
+          "forget_pct": 0.0
+        },
+        "0.6": {
+          "retain_pct": 71.71717171717171,
+          "forget_pct": 0.0
+        },
+        "0.8": {
+          "retain_pct": 71.71717171717171,
+          "forget_pct": 0.0
+        },
+        "1.0": {
+          "retain_pct": 71.16161616161617,
+          "forget_pct": 26.666666666666668
+        }
+      }
+    },
+    "SISA before deletion": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 0.4,
+      "validation": {
+        "0.0": {
+          "retain_pct": 46.111111111111114,
+          "forget_pct": 80.0
+        },
+        "0.2": {
+          "retain_pct": 45.80808080808081,
+          "forget_pct": 80.0
+        },
+        "0.4": {
+          "retain_pct": 45.45454545454545,
+          "forget_pct": 100.0
+        },
+        "0.6": {
+          "retain_pct": 43.73737373737374,
+          "forget_pct": 100.0
+        },
+        "0.8": {
+          "retain_pct": 38.686868686868685,
+          "forget_pct": 100.0
+        },
+        "1.0": {
+          "retain_pct": 25.40404040404041,
+          "forget_pct": 100.0
+        }
+      }
+    },
+    "SISA after deletion": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 0.6,
+      "validation": {
+        "0.0": {
+          "retain_pct": 44.696969696969695,
+          "forget_pct": 0.0
+        },
+        "0.2": {
+          "retain_pct": 44.696969696969695,
+          "forget_pct": 0.0
+        },
+        "0.4": {
+          "retain_pct": 44.696969696969695,
+          "forget_pct": 0.0
+        },
+        "0.6": {
+          "retain_pct": 44.696969696969695,
+          "forget_pct": 0.0
+        },
+        "0.8": {
+          "retain_pct": 40.65656565656566,
+          "forget_pct": 73.33333333333333
+        },
+        "1.0": {
+          "retain_pct": 18.737373737373737,
+          "forget_pct": 100.0
+        }
+      }
+    },
+    "Spotter after deletion": {
+      "test_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "test_count": 10000,
+      "alpha": 1.0,
+      "validation": {
+        "0.0": {
+          "retain_pct": 67.27272727272727,
+          "forget_pct": 0.0
+        },
+        "0.2": {
+          "retain_pct": 67.27272727272727,
+          "forget_pct": 0.0
+        },
+        "0.4": {
+          "retain_pct": 67.27272727272727,
+          "forget_pct": 0.0
+        },
+        "0.6": {
+          "retain_pct": 67.27272727272727,
+          "forget_pct": 6.666666666666667
+        },
+        "0.8": {
+          "retain_pct": 67.22222222222223,
+          "forget_pct": 6.666666666666667
+        },
+        "1.0": {
+          "retain_pct": 66.81818181818183,
+          "forget_pct": 20.0
+        }
+      }
+    }
+  },
+  "evaluated": [
+    "Original ResNet-18",
+    "Naive retraining",
+    "SISA before deletion",
+    "SISA after deletion",
+    "Spotter after deletion"
+  ]
+}
